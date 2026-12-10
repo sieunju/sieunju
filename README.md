@@ -36,24 +36,36 @@
 
 ---
 
-## 📚 Projects & Repositories
+## 📱 Play Store Apps
 
-### Learning & Development
-[![TIL](https://img.shields.io/badge/TIL-Today_I_Learned-5294E2?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/sieunju/TIL)
-[![Widget](https://img.shields.io/badge/Widget-Android_Widget-5DB075?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sieunju/widget)
-[![Gallery](https://img.shields.io/badge/Gallery-Image_Gallery-FE9A2E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sieunju/gallery)
-[![HttpTracking](https://img.shields.io/badge/HttpTracking-Network_Monitor-E74C3C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sieunju/httptracking)
+### kukalab - 안드로이드 개발자 도구 🆕
+
+안드로이드 개발자를 위한 도구 모음 앱 — 최근에 Play Store에 출시했습니다!
+
+- **Exported Activity / 딥링크 조회** — CSV · JSON 내보내기
+- **앱 분석** — 패키지 · 버전 · SDK · Activity, Flutter / React Native 판별
+- **네트워크 속도** — 실시간 ↓↑, Wi-Fi / 셀룰러 정보
+- **스도쿠** — 난이도 3단계, 실수 3회 제한, 클리어 기록
+
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.kuka.lab&hl=ko)
+
+### 퀵딥링크 (Quick Deep Link)
+
+쉽게 스캔하고 딥링크 테스트를 해보세요!
+
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.hmju.deeplink)
 
 ---
 
-## 📱 Play Store Apps
+## ⭐ Notable Repositories
 
-### 퀵딥링크 (Quick Deep Link)
-쉽게 스캔하고 딥링크 테스트를 해보세요!
-
-<a href="https://play.google.com/store/apps/details?id=com.hmju.deeplink">
-  <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play"/>
-</a>
+- [kukaLab](https://github.com/sieunju/kukaLab) — 안드로이드 개발자 도구 모음 앱 (위 Play Store 앱의 소스)
+- [httptracking](https://github.com/sieunju/httptracking) — 앱 개발 시 간단하게 HTTP를 볼 수 있습니다
+- [widget](https://github.com/sieunju/widget) — Visual한 View 들을 모아놓은 라이브러리
+- [gallery](https://github.com/sieunju/gallery) — Android Gallery Library 🤩
+- [deeplinkBot](https://github.com/sieunju/deeplinkBot) — 안드로이드 딥링크 테스트 전용 앱
+- [dailyScrum](https://github.com/sieunju/dailyScrum) — 로컬 LLM을 활용해서 데일리 스크럼을 작성합니다
+- [TIL](https://github.com/sieunju/TIL) — 📕 Today, I Learned Something
 
 ---
 
