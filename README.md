@@ -59,12 +59,9 @@
 
 ## ⭐ Notable Repositories
 
-- [kukaLab](https://github.com/sieunju/kukaLab) — 안드로이드 개발자 도구 모음 앱 (위 Play Store 앱의 소스)
 - [httptracking](https://github.com/sieunju/httptracking) — 앱 개발 시 간단하게 HTTP를 볼 수 있습니다
 - [widget](https://github.com/sieunju/widget) — Visual한 View 들을 모아놓은 라이브러리
 - [gallery](https://github.com/sieunju/gallery) — Android Gallery Library 🤩
-- [deeplinkBot](https://github.com/sieunju/deeplinkBot) — 안드로이드 딥링크 테스트 전용 앱
-- [dailyScrum](https://github.com/sieunju/dailyScrum) — 로컬 LLM을 활용해서 데일리 스크럼을 작성합니다
 - [TIL](https://github.com/sieunju/TIL) — 📕 Today, I Learned Something
 
 ---
